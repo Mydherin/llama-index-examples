@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
+
+[project]
+name = "agent-with-mcp"
+version = "0.1.0"
+description = "LlamaIndex agent with Model Context Protocol (MCP) integration"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "llama-index>=0.14.13",
+    "llama-index-llms-gemini>=0.6.2",
+    "llama-index-tools-mcp>=0.4.5",
+    "python-dotenv>=1.2.1",
+]
+
+[project.scripts]
+start = "agent_with_mcp:main"
